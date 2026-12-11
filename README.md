@@ -4,4 +4,15 @@ Student resources, events, lessons and recruitment for the English club of Mawla
 
 Live site: https://elsmbstu.qzz.io
 
+## About
+
 Founded in 2018. Membership is free and open to every department.
+
+The society runs speaking sessions, workshops, competitions and member recruitment for students who want to improve their English and confidence.
+
+## What is on the site
+
+- About the society and its committees
+- Events and sessions
+- Learning resources
+- Member recruitment
