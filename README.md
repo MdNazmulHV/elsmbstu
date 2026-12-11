@@ -16,3 +16,14 @@ The society runs speaking sessions, workshops, competitions and member recruitme
 - Events and sessions
 - Learning resources
 - Member recruitment
+
+## FAQ
+
+**Is this the official ELS MBSTU website?**
+Yes. Live site: https://elsmbstu.qzz.io
+
+**Who maintains it?**
+The English Language Society of MBSTU committee.
+
+**How can I join ELS?**
+Watch the live site and the ELS Facebook page for recruitment notices.
