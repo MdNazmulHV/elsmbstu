@@ -1,4 +1,5 @@
 # English Language Society of MBSTU
+![Stars](https://img.shields.io/github/stars/MdNazmulHV/elsmbstu) ![Last commit](https://img.shields.io/github/last-commit/MdNazmulHV/elsmbstu)
 
 Student resources, events, lessons and recruitment for the English club of Mawlana Bhashani Science and Technology University.
 
